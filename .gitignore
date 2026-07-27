@@ -1,0 +1,19 @@
+# Environments
+venv/
+env/
+.env
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Data & Output (Do not upload local test sets or results)
+data/
+output/
+*.xlsx
+
+# Logs & Audit
+*.log
+audit_report.txt
+secure_crash.log
